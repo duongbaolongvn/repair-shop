@@ -1,0 +1,22 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/repairshop
+    username: repair
+    password: repair
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+  mail:
+    host: localhost
+    port: 1025 # use mailcatcher/mailhog in dev
+
+server:
+  port: 8080
+
+app:
+  alerts:
+    to: ops@example.com
